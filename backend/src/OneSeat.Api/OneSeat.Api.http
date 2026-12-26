@@ -1,0 +1,6 @@
+@OneSeat.Api_HostAddress = http://localhost:5212
+
+GET {{OneSeat.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

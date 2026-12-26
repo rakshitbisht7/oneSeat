@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/backend/" />
+  <Folder Name="/backend/src/">
+    <Project Path="backend/src/OneSeat.Api/OneSeat.Api.csproj" />
+    <Project Path="backend/src/OneSeat.Core/OneSeat.Core.csproj" />
+    <Project Path="backend/src/OneSeat.Infrastructure/OneSeat.Infrastructure.csproj" />
+    <Project Path="backend/src/OneSeat.Worker/OneSeat.Worker.csproj" />
+  </Folder>
+  <Folder Name="/backend/tests/">
+    <Project Path="backend/tests/OneSeat.IntegrationTests/OneSeat.IntegrationTests.csproj" />
+    <Project Path="backend/tests/OneSeat.UnitTests/OneSeat.UnitTests.csproj" />
+  </Folder>
+</Solution>
