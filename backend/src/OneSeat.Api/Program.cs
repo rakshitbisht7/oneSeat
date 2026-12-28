@@ -1,8 +1,11 @@
+using OneSeat.Infrastructure;
+
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 builder.Services.AddHealthChecks();
+builder.Services.AddOneSeat(builder.Configuration.GetConnectionString("Default"));
 
 var app = builder.Build();
 
